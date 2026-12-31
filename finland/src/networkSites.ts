@@ -19,34 +19,8 @@ export interface NetworkSite {
 }
 
 export const NETWORK_SITES: NetworkSite[] = [
-  { name: "8K IPTV", url: "https://www.8kiptv.nl" },
-  { name: "IPTV Kopen", url: "https://www.iptv-kopen.net" },
-  { name: "IPTV Kopen (.org)", url: "https://www.iptv-kopen.org" },
-  { name: "OMNI IPTV", url: "https://www.omniiptv.app" },
-  { name: "OMNI IPTV (.org)", url: "https://www.omniiptv.org" },
-  { name: "Nero IPTV", url: "https://www.neroiptv.pro" },
-  { name: "Totaal TV", url: "https://www.totaaltv.online" },
-  { name: "Amiko IPTV", url: "https://amikoiptv.pro" },
-  { name: "Vood IPTV", url: "https://www.voodiptv.eu" },
-  { name: "IPTV Climb", url: "https://www.iptvclimb.eu" },
-  { name: "IPTV Mate", url: "https://www.iptvmate.eu" },
-  { name: "IP IPTV", url: "https://www.ipiptv.store" },
-  { name: "Pandora IPTV", url: "https://www.pandora-iptv.pro" },
-  { name: "Hakuna IPTV", url: "https://www.hakunaiptv.pro" },
-  { name: "Dark IPTV", url: "https://www.darkiptv.eu" },
-  { name: "Hot IPTV", url: "https://www.hotiptv.be" },
-  { name: "Swiv TV", url: "https://www.swiv-tv.nl" },
-  { name: "Beste IPTV", url: "https://www.besteiptv.site" },
-  { name: "Beste IPTV Nederland", url: "https://www.besteiptvneder.land" },
-  { name: "Nederland IPTV", url: "https://www.denederlandiptv.com" },
-  { name: "Beste IPTV Provider", url: "https://www.besteiptvprovider.nl" },
-  { name: "De IPTV Nederland", url: "https://www.deiptvneder.land" },
-  { name: "De Beste IPTV", url: "https://www.debesteiptv.site" },
-  { name: "IPTV 4K", url: "https://www.iptv4k.eu" },
-  { name: "NL IPTV", url: "https://www.nliptv.eu" },
-  { name: "Premium Dutch IPTV", url: "https://www.premiumdutchiptv.eu" },
-  { name: "Nederlands IPTV", url: "https://www.nederlandsiptv.eu" },
-  { name: "Beste IPTV EU", url: "https://www.besteriptv.eu" },
+  // PBN fix 2026-12-31: network cross-link mesh removed (was a dofollow footprint).
+  // Leave empty to ship no mesh; an entry equal to SITE_URL is auto-filtered.
 ];
 
 export interface AuthorityLink {

@@ -1,3 +1,5 @@
+import { KW_PILLARS } from "./kwPillars";
+import { KW_2027_PAGES } from "./kw2027Pages";
 // SEO keyword landing pages (TODO-1). Single source of truth shared by the SPA
 // router (src/App.tsx) and the post-build prerenderer (scripts/prerender.ts) so
 // the client-rendered page and the crawlable static HTML can never drift apart.
@@ -39,7 +41,7 @@ export interface KeywordPage {
   faq: KeywordFaq[];
 }
 
-const RAW_KEYWORD_PAGES: KeywordPage[] = [
+const RAW_KEYWORD_PAGES: KeywordPage[] = [...KW_PILLARS, ...KW_2027_PAGES, 
   {
     slug: "goedkoop-iptv-met-viaplay",
     keyword: "Goedkoop IPTV met Viaplay",
